@@ -1,6 +1,6 @@
 
 This plugin allows to display messages on the GLPI's homepage.
-Features
+# Features
 
     Create alerts with rich text like notes.
     Choose the desired publication start and end dates.
