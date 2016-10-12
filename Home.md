@@ -9,4 +9,4 @@ This plugin allows to display messages on the GLPI's homepage.
 
 
 # Recources
-* [Gallery](/pluginsGLPI/news/Gallery)
+* [Gallery](/pluginsGLPI/news/wiki/Gallery)
